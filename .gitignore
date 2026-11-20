@@ -361,3 +361,6 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+/Shell/fs.h.ifc.dt.d.json
+/Shell/fs.h.ifc.dt.module.json.command
+/Shell/shell.c.ifc.dt.module.json.command

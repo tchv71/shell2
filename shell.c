@@ -13,7 +13,7 @@
 extern char  cmdline[256];
 extern uint op_div16_mod;
 
-char   editorApp[] = "BOOT/EDIT.RK";
+char   editorApp[] = "BOOT/EDM.RK";
 char   viewerApp[] = "BOOT/VIEWM.RK";
 Panel  panelA;
 Panel  panelB;

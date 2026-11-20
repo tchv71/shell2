@@ -2984,7 +2984,7 @@ __shell_getSel__lc:
 ; ---- data ----
 	DEFINE __X80_DEF_editorApp
 _editorApp:
-	DEFB 66,79,79,84,47,69,68,73,84,46,82,75,0
+	DEFB 66,79,79,84,47,69,68,77,46,82,75,0
 	DEFINE __X80_DEF_viewerApp
 _viewerApp:
 	DEFB 66,79,79,84,47,86,73,69,87,77,46,82,75,0
