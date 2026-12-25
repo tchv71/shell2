@@ -27,6 +27,9 @@
     <None Include="shell.lst" />
     <None Include="shell.sym" />
     <None Include="README.md" />
+    <None Include="msxInit.asm">
+      <Filter>Source Files</Filter>
+    </None>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="cmd_copymove.c">

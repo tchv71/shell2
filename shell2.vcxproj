@@ -136,6 +136,7 @@ make all</NMakeReBuildCommandLine>
     <None Include="make-rka.js" />
     <None Include="Makefile" />
     <None Include="mem.asm" />
+    <None Include="msxInit.asm" />
     <None Include="README.md" />
     <None Include="shell.lst" />
     <None Include="shell.s" />

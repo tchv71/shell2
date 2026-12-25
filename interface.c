@@ -21,7 +21,13 @@ uchar* fileCursorAddr;
 //----- Palmira redefenitions -----
 
 void initPalmiraScreen() {
-  asm {
+  asm{
+    mvi     a,0
+    call    0d803h
+    lxi     d,3000h
+    lxi     b,80 * 30
+    mvi     a, 0f4h
+    call    0d80ch ; T_Fill
 ;    LXI H, 0C001h; VG_75+1
 ;    MVI M, 0
 ;    DCR	L
@@ -55,11 +61,11 @@ void initPalmiraScreen() {
 ;    VG75[0] = 0x77
 ;    VG75[0] = 0x50
 ;    VG75[1] = 0x23
-    mvi  a,50h
+    mvi     a,50h
     DI
-    OUT  98h+1
-    mvi  A,80h+1
-    OUT  98h+1
+    OUT     98h+1
+    mvi     A,80h+1
+    OUT     98h+1
     ;EI
   }
 }

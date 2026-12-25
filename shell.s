@@ -6661,6 +6661,12 @@ _drawInit:
 ; ---- initPalmiraScreen ----
 _initPalmiraScreen:
 _initPalmiraScreen.b0:
+	LD A,0
+	CALL 0d803h
+	LD DE,3000h
+	LD BC,80 * 30
+	LD A,0f4h
+	CALL 0d80ch
 	LD A,50h
 	DI
 	OUT (98h+1),A
