@@ -18,7 +18,7 @@ uchar  activePanel;
 uchar* fileCursorAddr;
 
 
-//----- Palmira redefenitions -----
+//----- Palmira redefinitions -----
 
 void initPalmiraScreen() {
   asm{
